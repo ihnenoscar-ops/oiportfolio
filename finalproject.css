@@ -1,0 +1,452 @@
+header {background-color:lightgray;
+    color:black;
+    font-family:'Trebuchet MS', Helvetica, sans-serif;}
+
+.header-container {display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    max-width: 1700px;
+    margin: 0 auto;}
+
+.header-container h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+nav {background-color:lightgrey;}
+
+.header-container nav ul {list-style-type:none;
+    display: flex;
+    gap: 1.5em;
+    List-style-type: none;
+      padding: 0;
+      margin: 0;}
+
+.header-container nav a {color: black;
+    text-decoration:none;
+    font-family:'Trebuchet MS', Helvetica, sans-serif;
+    font-size: 1.1em;}
+
+.header-container nav a:hover {color: slategray;
+    font-weight: bold;
+    font-size: 1.2em;
+    transition: all 0.2s ease-in-out;}
+
+.waterpolo_img {
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    aspect-ratio: 3/2;
+    background-image: url('waterpolomain.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+  }
+
+  .header-container h1 {
+    margin-bottom: 15px;
+  }
+
+  .header-container nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .header-container nav li {
+    list-style: none;
+    }
+
+  .waterpolo_img {
+    width: 75%;
+    height: auto;
+    aspect-ratio: 3/2;
+  }
+
+  .waterpolo_content {
+      width: 75% !important;
+      max-width: 100% !important;
+      margin: 0 auto !important;
+      text-align: center !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+  }
+
+  .waterpolo_content h2,
+  .waterpolo_content p,
+  .top-orientation h2,
+  .top-orientation p {
+      text-align: center !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+      width: 100% !important;
+  }
+
+    .top-orientation {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        width: 100% !important;
+  }
+
+  body,
+  main,
+  .main-content,
+  .top-orientation,
+  .waterpolo_content {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
+
+
+
+/* find box for this image to add media query*/
+
+/* adapt image config. to change size on larger screens*/
+
+.waterpolo_img img {
+    display: none; 
+}
+
+.waterpolo_content {
+    width: 35%;
+    background-color: rgba(255, 255, 255, 0.92);
+    padding: 25px;
+    border-radius: 10px;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.waterpolo_content a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.waterpolo_content a:hover {
+    background-color: lightgray;
+    color: black;
+}
+
+#biography {
+    margin-top: 50px;
+    padding-left: 55px;
+    padding-right: 80px;
+}
+
+#biography h2 {
+    border-top: 2px solid black;
+    border-radius: 2px;
+    width: 350px;
+    padding-top: 20px;
+    margin-top: 0;
+    font-family: "Courier New", Courier, monospace;
+}
+
+#biography p {
+    max-width: 85%;
+    margin-top: 15px;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.top-orientation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px;
+}
+
+#footer {
+    margin-top: 60px;
+    padding: 40px 54px;
+    border-top: 1px solid #ddd;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.footer-top p, .footer-form-wrap p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-left: 30px;
+}
+
+.contact-icons .icon {
+    width: 32px;
+    height: 32px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-icons .icon:hover {
+    background: #444;
+}
+
+.footer-form-wrap {
+    max-width: 700px;
+}
+
+.footer-form-wrap h3 {
+    font-size: 26px;
+    font-style: italic;
+    margin: 20px 0 25px 0;
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.form-row {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group.full {
+    margin-top: 10px;
+}
+
+.form-group label {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.form-group input, .form-group textarea {
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 6px 0;
+    font-family: inherit;
+    outline: none;
+    background: transparent;
+}
+
+.form-group textarea {
+    resize: none;
+}
+
+.submit-btn {
+    margin-top: 20px;
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.photo-card {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.photo-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 10px;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.photo-card:hover figcaption {
+  opacity: 1;
+}
+
+/* Stack on small screens */
+@media (max-width: 700px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 20px;
+  text-align: left;
+}
+
+.resume-card h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+  font-family:'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.resume-card p {
+  font-style: italic;
+  line-height: 1.5;
+  font-family:'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.resume-card ul {
+  list-style-type: circle;
+  list-style-position: inside;
+  font-family:'Trebuchet MS', Helvetica, sans-serif;
+}
+
+.resume-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 15px;
+}
+
+/* Stack on small screens */
+@media (max-width: 700px) {
+  .resume-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+#photos_content {
+    margin-top: 50px;
+    padding-left: 55px;
+    padding-right: 80px;
+}
+
+#photos_content h2 {
+    border-top: 2px solid black;
+    border-radius: 2px;
+    width: 350px;
+    padding-top: 20px;
+    margin-top: 0;
+    font-family: "Courier New", Courier, monospace;
+}
+
+#photos_content p {
+    font-family: "Courier New", Courier, monospace;
+}
+
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 100;
+    flex-direction: column;
+    align-items: center;
+    justify-content: safe center;
+    padding: 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+.lightbox:target {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 90vw;
+    max-height: calc(100vh - 220px);
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.lightbox p {
+    color: white;
+    margin-top: 15px;
+    font-size: 1.2em;
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+    font-family: "Courier New", Courier, monospace;
+}
+
+.lightbox .close {
+    color: white;
+    text-decoration: none;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 1.2em;
+    font-family:'Trebuchet MS', Helvetica, sans-serif;
+}
+
+
+@media (max-width: 800px) {
+    .lightbox .close,
+    .lightbox-close,
+    .close {
+        position: static;
+        top: auto;
+        right: auto;
+        align-self: flex-end;
+        margin: 0 5vw 8px 0;
+        background-color: rgba(0, 0, 0, 0.75);
+        color: #fff;
+        padding: 4px 10px;
+        border-radius: 6px;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+        z-index: 10;
+    }
+}
